@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: rgb(245, 245, 245);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  max-height: 100%;
+  width: 100vw;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "nav" "main";
+  background: linear-gradient(
+    to bottom,
+    rgb(8, 8, 8),
+    rgb(10, 10, 10),
+    rgb(12, 12, 12),
+    rgb(15, 15, 15)
+  );
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+nav {
+  display: flex;
+  grid-area: nav;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 85px;
+  margin: 1rem 2rem;
+}
+
+.logout-btn {
+  margin: 1rem 2rem;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.25rem;
+  background-color: rgb(255, 29, 29);
+  cursor: pointer;
+  position: relative;
+}
+
+.logout-btn::after {
+  content: "";
+  position: absolute;
+  background-color: rgb(255, 29, 29, 0.7);
+  height: calc(100% + 4px);
+  width: calc(100% + 4px);
+  filter: blur(16px);
+  top: -2px;
+  left: -2px;
+  border-radius: 12px;
+  transition: opacity 0.6s ease;
+  opacity: 0;
+  z-index: -1;
+}
+
+.logout-btn:hover::after {
+  opacity: 1;
+}
+
+main {
+  grid-area: main;
+  margin: 2% 2% 0% 2%;
+}
+
+main h1 {
+  margin-bottom: 2rem;
+}
+
+.task-list-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.task-container {
+  height: 300px;
+  background: linear-gradient(to top, rgb(15, 15, 15), rgb(17, 17, 17));
+  box-shadow: 0px 4px 15px rgb(0, 0, 0, 0.2);
+  border-radius: 20px;
+}
