@@ -8,15 +8,52 @@
   </head>
   <body>
     <div class="login-container">
-      <h2>Login</h2>
+      <h1>Login</h1>
 
       <div id="errorMsg" class="error">Invalid email/password</div>
+      <h3>Email</h3>
+      <input class="email email-login" type="email" placeholder="Email" />
+      <h3>Password</h3>
+      <input
+        class="password password-login"
+        type="password"
+        placeholder="Password"
+      />
 
-      <input id="email" type="email" placeholder="Email" />
-      <input id="password" type="password" placeholder="Password" />
-
-      <button onclick="login()">Login</button>
+      <div class="login-btns">
+        <button class="login-btn">Login</button>
+        <button class="register-btn register-login-btn">Register</button>
+      </div>
     </div>
-    <script src="app.js"></script>
+
+    <div class="register-container">
+      <h1>Register</h1>
+
+      <div id="errorMsg" class="error">Invalid email/password</div>
+      <h3>First Name</h3>
+      <input id="first-name" type="text" placeholder="First Name" required />
+      <h3>Last Name</h3>
+      <input id="last-name" type="text" placeholder="Last Name" required />
+      <h3>Email</h3>
+      <input
+        class="email email-register"
+        type="email"
+        placeholder="Email"
+        required
+      />
+      <h3>Password</h3>
+      <input
+        class="password password-register"
+        type="password"
+        placeholder="Password"
+        required
+      />
+
+      <div class="register-btns">
+        <button class="register-btn register-btn-submit">Register</button>
+        <button class="modal-cancel-btn">Cancel</button>
+      </div>
+    </div>
+    <script src="login.js"></script>
   </body>
 </html>
